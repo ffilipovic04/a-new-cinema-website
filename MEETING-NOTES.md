@@ -33,6 +33,11 @@ Present: Ida, Samuel, and Lea
 • Requirement: 5 cards created, 3 programmed. 
 • Focus on the homepage (static; no links, no moving elements). 
 • The cinema name shall be “Kino Piteå.” 
-o The question of using real film titles versus fictional ones (e.g., “Star Cars”) will be discussed tomorrow with Andreas. 
+• The question of using real film titles versus fictional ones (e.g., “Star Cars”) will be discussed tomorrow with Andreas. 
 • Images from Unsplash are being used (free to publish). 
 • Additional pages (filtering by tags, etc.) are for future tasks, not for now. 
+
+# Check-in 17/12
+Present: Ida, Samuel, Filip och Abbe 
+• Individual split for who does what is completed
+• Each person has the task to finish off with 5 cards in Jira-scrum and therefore it should be 25 cards in total done by tomorrow 18/12

@@ -4,4 +4,8 @@
 - [x] Ask Andreas tomorrow (17/12) about which images are permitted for use with film titles.
 - [x] Improve the distribution of tasks for tomorrow.
 
-# 17/12
+# Deadline 18/12 23:59
+- [] Create 25 cards in total, 5/person
+- [] Poker planning https://discordapp.com/channels/1580641044071055412/1580641045727678629/1583096222804345032
+- [] Each person should've created each branch
+

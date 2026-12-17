@@ -11,7 +11,11 @@
 • Where to get information: JSON-file
 
 # VSCode individual split
----
+Lea: Design system 
+Samuel: Start-site
+Ida: Movies & calender
+Abbe: Event 
+Filip: Data structure & JSON
 
 # Github rules
 • MERGE RULE: Filip is responsible for merging
