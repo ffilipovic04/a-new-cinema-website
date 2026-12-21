@@ -41,3 +41,17 @@ Present: Ida, Samuel, and Lea
 Present: Ida, Samuel, Filip och Abbe 
 • Individual split for who does what is completed
 • Each person has the task to finish off with 5 cards in Jira-scrum and therefore it should be 25 cards in total done by tomorrow 18/12
+
+# Check-in 18/12
+Present: Everyone
+• Started off by check how it went for everyone with the TODOs
+• Everyone has completed with creating 5 cards each and almost everyone has created
+  a branch for their first PBI.
+• Went through each and every card with Planning Poker
+• Talked through on what the group as striving after an came to the point that we
+  want to hit VG
+• Monday 21/12 is the start of the first sprint
+
+# Upcoming meetings 
+• Monday 21/12 13:00
+• Tuesday 22/12 09:00
