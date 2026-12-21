@@ -1,3 +1,7 @@
+# Site structure
+Site name - Kino
+Movies - Star cars, Avengers: Infinity war, Avengers Endgame Encoer & Avengers: Doomsday, 
+
 # Tools
 • GitHub
 • Figma & Jira
