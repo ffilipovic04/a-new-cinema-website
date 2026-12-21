@@ -42,16 +42,17 @@ Present: Ida, Samuel, Filip och Abbe
 • Individual split for who does what is completed
 • Each person has the task to finish off with 5 cards in Jira-scrum and therefore it should be 25 cards in total done by tomorrow 18/12
 
-# Check-in 18/12
-Present: Everyone
-• Started off by check how it went for everyone with the TODOs
-• Everyone has completed with creating 5 cards each and almost everyone has created
-  a branch for their first PBI.
-• Went through each and every card with Planning Poker
-• Talked through on what the group as striving after an came to the point that we
-  want to hit VG
-• Monday 21/12 is the start of the first sprint
-
-# Upcoming meetings 
-• Monday 21/12 13:00
-• Tuesday 22/12 09:00
+# Meeting today 21/12
+Present: Ida, Lea, Samuel, Filip och Abbe 
+• Talked through for how it went for everyone writing their cards
+• Each and every person is finished with their cards but gotta review it one more time for each one before Filip (Scrum Master) starts the sprint. So we added 1h extra for that.
+• We also planned up for upcoming check-ins for this week cause 4 of 5 persons from the team
+strives for VG which are Filip, Samuel, Lea and Ida. 
+• The scrum master started the sprint the 21/12-2026 at 14.30.
+• Sprint start 21/12-2026 at 14.30
+  Sprint deadline 7/1-2027 at 23:59
+# Scrum Master check-ins
+• The check-in times are scheduled in Discord and the times are:
+Tuesday, 22 december, 09:00 (15min) 
+Wednesday, 23 december, 09:00 (15min) 
+Thursday, 24th december (christmas), 09:00 (15min) 
