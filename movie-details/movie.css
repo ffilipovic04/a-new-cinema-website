@@ -1,0 +1,30 @@
+body {
+    background-color: #1E1E1E;
+}
+
+.movie-grid {
+    display:grid;
+    grid-auto-rows: auto;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 16px;
+
+    width: 100%;
+    max-width: 50dvw;
+    margin-inline: auto;
+}
+
+.movie-card{
+    min-width: 0;
+}
+
+.movie-card__poster {
+    display: block;
+    width: 100%;
+    aspect-ratio: 2/3;
+    object-fit: cover;
+}
+
+.movie-card__title{
+    margin: 8px 0 0;
+    font-size: 0.95rem;
+}
