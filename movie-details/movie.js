@@ -1,7 +1,7 @@
 const mockMovies = [
   {
     id: 1,
-    title: "Star Cars: Event Horizon",
+    title: "STAR CARS: EVENT HORIZON",
     year: 2024,
     rating: 8.5,
     featured: true,
@@ -9,7 +9,7 @@ const mockMovies = [
   },
   {
     id: 2,
-    title: "Star Cars: Dark Matter",
+    title: "STAR CARS: DARK MATTER",
     year: 2016,
     rating: 7.9,
     featured: false,
@@ -17,7 +17,7 @@ const mockMovies = [
   },
   {
     id: 3,
-    title: "Star Cars: Zero Gravity",
+    title: "STAR CARS: ZERO GRAVITY",
     year: 2017,
     rating: 8.0,
     featured: false,
@@ -25,7 +25,7 @@ const mockMovies = [
   },
   {
     id: 4,
-    title: "Star Cars: Nebula Circuit",
+    title: "STAR CARS: NEBULA CIRCUIT",
     year: 2017,
     rating: 8.0,
     featured: false,
@@ -35,7 +35,7 @@ const mockMovies = [
 
 const grid = document.getElementById("movie-grid");
 
-const repeatedMovies = Array.from({ length: 3 }, (_, round) =>
+const repeatedMovies = Array.from({ length: 9 }, (_, round) =>
   mockMovies.map((movie) => ({
     ...movie,
     id: `${movie.id}-${round + 1}`,

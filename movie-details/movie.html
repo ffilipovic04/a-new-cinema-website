@@ -1,16 +1,33 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Aktuella filmer</title>
-    <link rel="stylesheet" href="movie.css">
-</head>
-<body>
 
-    <section class="movie-grid" id="movie-grid"> <!-- The movie cards are generated here using JS. --></section>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
 
+    <link rel="stylesheet" href="movie.css" />
+  </head>
+  <body>
+    <header class="site-header">
+        <h1 class="site-title">BIOGRAF</h1>
+    </header>
     
+    <h1 class="page-title">Aktuella filmer</h1>
+    <section class="movie-grid" id="movie-grid">
+        
+      <!-- The movie cards are generated here using JS. -->
+    </section>
+
+    <footer class="site-footer"> 
+        <h6 class="site-footer-links">Kontakt|Öppetider|Adress</h6>
+    </footer>
     <script src="movie.js" defer></script>
-</body>
+  </body>
 </html>
