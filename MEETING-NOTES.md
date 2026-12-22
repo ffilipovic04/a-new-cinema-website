@@ -56,3 +56,14 @@ strives for VG which are Filip, Samuel, Lea and Ida.
 Tuesday, 22 december, 09:00 (15min) 
 Wednesday, 23 december, 09:00 (15min) 
 Thursday, 24th december (christmas), 09:00 (15min) 
+
+# Daily Scrum 22/12
+
+Scrum Master: Ida 
+Närvarande : Abbe, Filip, Lea och Samuel 
+
+1. Vad har du gjort sedan förra mötet? Och har ni fått upp en branch på GitHub som är länkad till Jira?
+2. Vad tänker du göra inför nästa möte imorgon?
+3. Är det något som hindrar dig från att uträtta ditt planerade arbete?
+
+Flera har börjat koda, andra har avslutat förberedelserna och drar igång idag. Parallellt kompletteras designen utan att blockera arbetet, och målet är minst 50 % på första kortet den här veckan (förmodligen blir majoriteten färdiga med sitt första kort). Alla har inte fått upp en branch som är länkad till Jira än, så scrum master stämmer av i slutet av dagen så att ingen har problem med det. Vi håller ett rimligt tempo med hänsyn till julveckan och att hälsan kan påverka någon, så ingen känner sig stressad.
