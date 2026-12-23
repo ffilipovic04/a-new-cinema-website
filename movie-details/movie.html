@@ -16,17 +16,30 @@
   </head>
   <body>
     <header class="site-header">
-        <h1 class="site-title">BIOGRAF</h1>
+      <h1 class="site-title">BIOGRAF</h1>
     </header>
-    
+
     <h1 class="page-title">Aktuella filmer</h1>
     <section class="movie-grid" id="movie-grid">
-        
       <!-- The movie cards are generated here using JS. -->
     </section>
 
-    <footer class="site-footer"> 
-        <h6 class="site-footer-links">Kontakt|Öppetider|Adress</h6>
+    <p class="empty-state" id="empty-state" hidden>Inga aktuella filmer</p>
+
+    <dialog id="my-dialog" popover>
+      <h2 id="my-dialog-title"></h2>
+      <p id="my-dialog-id"></p>
+      <button
+        type="button"
+        popovertarget="my-dialog"
+        popovertargetaction="hide"
+      >
+        Close
+      </button>
+    </dialog>
+
+    <footer class="site-footer">
+      <h6 class="site-footer-links">Kontakt|Öppetider|Adress</h6>
     </footer>
     <script src="movie.js" defer></script>
   </body>
