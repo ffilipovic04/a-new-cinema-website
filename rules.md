@@ -11,7 +11,7 @@ Movies - Star cars, Avengers: Infinity war, Avengers Endgame Encoer & Avengers: 
 • Type of code: Vanilla CSS & HTML
 • Extensions: Prettier, Live Server, Markdown Preview  Enhanced
 • How to code: Starting from up to down
-• Comment language: English
+• Language: English
 • Where to get information: JSON-file
 
 # VSCode individual split
