@@ -1,0 +1,22 @@
+.about {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.about__text {
+  line-height: 1.6;
+  margin-bottom: 2rem;
+}
+
+.about__info {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+}
+
+.about__box {
+  padding: 1.5rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
