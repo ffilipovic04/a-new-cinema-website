@@ -1,0 +1,94 @@
+[
+    {
+        "id": 1,
+        "title": "Avengers: Infinity war",
+        "genre": "Action, Sci-Fi, Adventure",
+        "durationMinutes": 149,
+        "ageRating": "Rated 11",
+        "status": "current",
+        "poster": "./assets/posters/avengers-infinity-war.jpg",
+        "trailerUrl": "https://www.youtube.com/watch?v=6ZfuNTqbHE8",
+        "description": "The Avengers and their allies must be willing to sacrifice all in an attempt to defeat the powerful Thanos before his blitz of devastation and ruin puts an end to the universe.",
+        "showtimes": [
+            {
+                "date": "2026-12-26",
+                "time": "20.00",
+                "auditorium": "Auditorium 1"
+            },
+            {
+                "date": "2026-12-28",
+                "time": "21.30",
+                "auditorium": "Auditorium 1"
+            }
+        ]
+    },
+    {
+        "id": 2,
+        "title": "Avengers: Endgame Encore",
+        "genre": "Action, Sci-Fi, Adventure",
+        "durationMinutes": 188,
+        "ageRating": "Rated 11",
+        "status": "current",
+        "poster": "./assets/posters/avengers-endgame-encore.jpg",
+        "trailerUrl": "https://www.youtube.com/watch?v=TcMBFSGVi1c",
+        "description": "After the devastating events of Avengers: Infinity War (2018), the universe is in ruins. With the help of remaining allies, the Avengers assemble once more in order to reverse Thanos' actions and restore balance to the universe.",
+        "showtimes": [
+            {
+                "date": "2026-12-29",
+                "time": "17.30",
+                "auditorium": "Auditorium 2"
+            },
+            {
+                "date": "2026-12-29",
+                "time": "20.00",
+                "auditorium": "Auditorium 1"
+            }
+        ]
+    },
+    {
+        "id": 3,
+        "title": "Avengers: Doomsday",
+        "genre": "Action, Sci-Fi, Adventure",
+        "durationMinutes": 150,
+        "ageRating": "Rated 11",
+        "status": "current",
+        "poster": "./assets/posters/avengers-doomsday.jpg",
+        "trailerUrl": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8",
+        "description": "Heroes from three different worlds must unite when they're thrust together to confront a catastrophic danger that could destroy everything they know.",
+        "showtimes": [
+            {
+                "date": "2026-12-26",
+                "time": "16.30",
+                "auditorium": "Auditorium 1"
+            },
+            {
+                "date": "2026-12-28",
+                "time": "21.30",
+                "auditorium": "Auditorium 1"
+            }
+        ]
+    },
+    {
+        "id": 4,
+        "title": "Star cars",
+        "genre": "Action, Sci-Fi, Comedy",
+        "durationMinutes": 120,
+        "ageRating": "Rated 7",
+        "status": "upcoming",
+        "poster": "./assets/posters/star-cars.jpg",
+        "trailerUrl": "https://www.youtube.com/watch?v=sGbxmsDFVnE",
+        "description": "In a galaxy far, far away, the galaxy’s fastest space racer enters the ultimate intergalactic street race to save their home planet.",
+        "showtimes": [
+            {
+                "date": "2026-12-26",
+                "time": "20.00",
+                "auditorium": "Auditorium 1"
+            },
+            {
+                "date": "2026-12-28",
+                "time": "21.30",
+                "auditorium": "Auditorium 1"
+            }
+        ]
+    }
+]
