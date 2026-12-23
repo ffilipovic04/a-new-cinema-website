@@ -1,4 +1,4 @@
-/* header + navigation (kort 1) lea */
+/* header + navigation (kort 1) */
 
 /* själva headern */
 .site-header {
@@ -27,7 +27,7 @@
   width: auto;
 }
 
-/* länkarna */
+/* länkarna på en rad */
 .main-nav ul {
   display: flex;
   justify-content: space-around;
