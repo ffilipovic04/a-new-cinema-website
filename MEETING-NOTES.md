@@ -56,3 +56,19 @@ strives for VG which are Filip, Samuel, Lea and Ida.
 Tuesday, 22 december, 09:00 (15min) 
 Wednesday, 23 december, 09:00 (15min) 
 Thursday, 24th december (christmas), 09:00 (15min) 
+
+# Scrum daily Master 22/12, Kl: 09:00:
+
+Scrum Master: Lea
+Närvarande: Ida, Samuel, Abbe, Filip
+
+check points questions: 
+
+1.Vad har du gjort sedan förra mötet?
+2.Vad tänker du göra inför nästa möte imorgon?
+3.Är det något som hindrar dig från att uträtta ditt planerade arbete?
+4. Hur mår gruppen?
+5. Vad tycker alla in gruppen om våra Figma design?
+
+  everyone working on their cards, and the gorup doing ok for now, no stress and we had a good meeting where everyone felt understood. We have more some thing to check and talk about for the next meeting. 
+
