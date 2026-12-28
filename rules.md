@@ -1,3 +1,7 @@
+# Site structure
+Site name - Kino
+Movies - Star cars, Avengers: Infinity war, Avengers Endgame Encoer & Avengers: Doomsday, 
+
 # Tools
 • GitHub
 • Figma & Jira
@@ -5,7 +9,7 @@
 
 # VSCode structure & rules
 • Type of code: Vanilla CSS & HTML
-• Extensions: Prettier, Live Server
+• Extensions: Prettier, Live Server, Markdown Preview  Enhanced
 • How to code: Starting from up to down
 • Comment language: English
 • Where to get information: JSON-file
