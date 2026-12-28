@@ -67,3 +67,18 @@ Närvarande : Abbe, Filip, Lea och Samuel
 3. Är det något som hindrar dig från att uträtta ditt planerade arbete?
 
 Flera har börjat koda, andra har avslutat förberedelserna och drar igång idag. Parallellt kompletteras designen utan att blockera arbetet, och målet är minst 50 % på första kortet den här veckan (förmodligen blir majoriteten färdiga med sitt första kort). Alla har inte fått upp en branch som är länkad till Jira än, så scrum master stämmer av i slutet av dagen så att ingen har problem med det. Vi håller ett rimligt tempo med hänsyn till julveckan och att hälsan kan påverka någon, så ingen känner sig stressad.
+# Scrum daily Master 22/12, Kl: 09:00:
+
+Scrum Master: Lea
+Närvarande: Ida, Samuel, Abbe, Filip
+
+check points questions: 
+
+1.Vad har du gjort sedan förra mötet?
+2.Vad tänker du göra inför nästa möte imorgon?
+3.Är det något som hindrar dig från att uträtta ditt planerade arbete?
+4. Hur mår gruppen?
+5. Vad tycker alla in gruppen om våra Figma design?
+
+  everyone working on their cards, and the gorup doing ok for now, no stress and we had a good meeting where everyone felt understood. We have more some thing to check and talk about for the next meeting. 
+

@@ -1,0 +1,55 @@
+/* header + navigation (kort 1) */
+
+/* själva headern */
+.site-header {
+  font-family: Inter, "Segoe UI", Arial, sans-serif;
+  color: #ffffff;
+}
+
+/* logotyp , navigeringen  */
+.header-inner {
+  width: 68%;
+  min-width: 760px;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 1.1rem 2.5rem 1.4rem;
+  background-color: #25100c;
+  border-radius: 0 0 48px 48px;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  column-gap: 2rem;
+}
+
+.header-logo img {
+  display: block;
+  height: 56px;
+  width: auto;
+}
+
+/* länkarna på en rad */
+.main-nav ul {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.main-nav a {
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.main-nav a:hover {
+  text-decoration: underline;
+}
+
+.main-nav a:focus-visible,
+.header-logo:focus-visible {
+  outline: 2px solid #f5c542;
+  outline-offset: 4px;
+}
