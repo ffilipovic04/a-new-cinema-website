@@ -42,10 +42,10 @@ Present: Ida, Samuel, Filip och Abbe
 • Individual split for who does what is completed
 • Each person has the task to finish off with 5 cards in Jira-scrum and therefore it should be 25 cards in total done by tomorrow 18/12
 
-# Meeting today 21/12
+# Meeting today 21/12, Scrum Master (Filip)
 Present: Ida, Lea, Samuel, Filip och Abbe 
 • Talked through for how it went for everyone writing their cards
-• Each and every person is finished with their cards but gotta review it one more time for each one before Filip (Scrum Master) starts the sprint. So we added 1h extra for that.
+• Each and every person is finished with their cards but gotta review it one more time for each one before Scrum Master starts the sprint. So we added 1h extra on that.
 • We also planned up for upcoming check-ins for this week cause 4 of 5 persons from the team
 strives for VG which are Filip, Samuel, Lea and Ida. 
 • The scrum master started the sprint the 21/12-2026 at 14.30.
