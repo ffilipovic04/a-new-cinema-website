@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="sv">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Piteå Biograf</title>
+    <link rel="stylesheet" href="header.css" />
+    <link rel="stylesheet" href="footer.css" />
+    <style>
+      body {
+        margin: 0;
+        background-color: #121212;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+      }
+
+      /* fyller ut sidan så att footern hamnar längst ner */
+      main {
+        flex: 1;
+      }
+    </style>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="header-logo" href="index.html">
+          <img src="assets/header_logo_1.png" alt="Piteå Biograf, till startsidan" />
+        </a>
+
+        <nav class="main-nav" aria-label="Huvudmeny">
+          <ul>
+            <li><a href="#">Gå på bio</a></li>
+            <li><a href="#">Bli medlem</a></li>
+            <li><a href="#">Bli medlem</a></li>
+            <li><a href="#">Barn &amp; Familj</a></li>
+            <li><a href="#">Kundservice</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main></main>
+
+    <footer class="site-footer">
+      <div class="footer-top">
+        <div class="footer-group">
+          <section class="footer-block">
+            <h2>Öppettider</h2>
+            <p>
+              Mån–Fre 16.00–22.00<br />
+              Lör–Sön 12.00–23.00
+            </p>
+          </section>
+
+          <section class="footer-block">
+            <h2>Kontakt</h2>
+            <p>
+              Tel: 0911-000 00<br />
+              <a href="mailto:info@piteabiograf.se">info@piteabiograf.se.startkort</a>
+            </p>
+          </section>
+        </div>
+
+        <a class="footer-logo" href="index.html">
+          <img src="assets/header_logo_1.png" alt="Piteå Biograf, till startsidan" />
+        </a>
+
+        <div class="footer-group">
+          <section class="footer-block">
+            <h2>Våra adress</h2>
+            <p>
+              Storgatan 1<br />
+              941 00 Piteå
+            </p>
+          </section>
+
+          <section class="footer-block">
+            <h2>Social medier</h2>
+            <ul>
+              <li><a href="#">Facebook</a></li>
+              <li><a href="#">Instagram</a></li>
+            </ul>
+          </section>
+        </div>
+      </div>
+
+      <hr class="footer-line" />
+    </footer>
+  </body>
+</html>
