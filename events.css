@@ -1,0 +1,38 @@
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: #121212;
+  color: #ffffff;
+  font-family: Inter, "Segoe UI", Arial, sans-serif;
+}
+
+.events {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.events__title {
+  text-align: center;
+}
+
+.events__list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+.event-card {
+  padding: 1rem;
+  background-color: #25100c;
+  border-radius: 8px;
+}
+
+.event-card__title {
+  color: #f5c542;
+  font-size: 1.2rem;
+}
+
+.event-card__date {
+  font-weight: 600;
+}

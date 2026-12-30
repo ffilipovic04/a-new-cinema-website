@@ -82,3 +82,14 @@ check points questions:
 
   everyone working on their cards, and the gorup doing ok for now, no stress and we had a good meeting where everyone felt understood. We have more some thing to check and talk about for the next meeting. 
 
+# Daily Scurm 29/12
+
+Scrum Master: Ida. Närvarande: Abbe, Lea, Samuel. Sen ankomst: Filip.
+
+- Status: Flera är klara eller nästan klara med sitt andra kort. Det fanns en del hinder.
+- PR & konflikter: Scrum 31 är avprovad men har en mergekonflikt som måste lösas innan Scrum 29 kan lägga in footern i sin PR och godkännas. 
+  Scrum 22 behöver godkännas.
+- Nästa steg: Filip ska kika på mergekonflikten. Abbe ska godkänna Scrum 22.
+- Påminnelse: Flytta era kort till Done om ni anser att ni är klara med dem.
+
+
