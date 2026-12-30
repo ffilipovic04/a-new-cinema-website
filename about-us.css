@@ -33,3 +33,17 @@ body {
   color: #f5c542;
   font-size: 1.2rem;
 }
+
+body {
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+.about {
+  width: 100%;
+  box-sizing: border-box;
+}
