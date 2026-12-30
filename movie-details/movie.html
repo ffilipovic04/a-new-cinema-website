@@ -27,35 +27,57 @@
     <p class="empty-state" id="empty-state" hidden>Inga aktuella filmer</p>
 
     <div class="my-dialog" id="my-dialog" popover role="dialog">
-      <h2 id="my-dialog-title"></h2>
+      <div class="my-dialog__layout">
+        <div class="my-dialog__content">
+          <h2 id="my-dialog-title"></h2>
 
-      <section aria-label="Beskrivning">
-        <p id="my-dialog-description"></p>
-      </section>
-      <section aria-label="Genre">
-        <p id="my-dialog-genre"></p>
-      </section>
-      <section aria-label="Betyg">
-        <p id="my-dialog-rating"></p>
-      </section>
-      <section aria-label="Årtal">
-        <p id="my-dialog-year"></p>
-      </section>
-      <section aria-label="Speltid">
-        <p id="my-dialog-duration"></p>
-      </section>
-      <section aria-label="Ålder">
-        <p id="my-dialog-age-rating"></p>
-      </section>
+          <section aria-label="Beskrivning">
+            <p id="my-dialog-description"></p>
+          </section>
+          <section aria-label="Genre">
+            <p id="my-dialog-genre"></p>
+          </section>
+          <section aria-label="Betyg">
+            <p id="my-dialog-rating"></p>
+          </section>
+          <section aria-label="Årtal">
+            <p id="my-dialog-year"></p>
+          </section>
+          <section aria-label="Speltid">
+            <p id="my-dialog-duration"></p>
+          </section>
+          <section aria-label="Ålder">
+            <p id="my-dialog-age-rating"></p>
+          </section>
 
-      <button
-        type="button"
-        class="my-dialog__close-btn"
-        popovertarget="my-dialog"
-        popovertargetaction="hide"
-      >
-        Stäng
-      </button>
+          <button
+            type="button"
+            class="my-dialog__close-btn"
+            popovertarget="my-dialog"
+            popovertargetaction="hide"
+          >
+            Stäng
+          </button>
+        </div>
+
+        <aside class="my-dialog__aside">
+          <div class="my-dialog__poster-wrap">
+            <img
+              id="my-dialog-poster"
+              class="my-dialog__poster"
+              src="./star-cars.png"
+              alt=""
+            />
+          </div>
+
+          <div class="trailer-actions" id="trailer-actions">
+            <button class="trailer-actions__btn" id="trailer_btn" type="button">
+              Movie<br />trailer
+            </button>
+            <p id="trailer-error" class="trailer-error" hidden></p>
+          </div>
+        </aside>
+      </div>
     </div>
 
     <div class="trailer-popover" id="trailer-popover" popover="manual">
@@ -68,13 +90,6 @@
         Stäng trailer
       </button>
       <div class="trailer-popover__frame" id="frame-container"></div>
-    </div>
-
-    <!-- Knappen som laddar ramen och öppnar trailer-popovern -->
-    <div class="trailer-actions" id="trailer-actions">
-      <button class="trailer-actions__btn" id="trailer_btn" type="button">
-        Movie<br />trailer
-      </button>
     </div>
 
     <footer class="site-footer">
