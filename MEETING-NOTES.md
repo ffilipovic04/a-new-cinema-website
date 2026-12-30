@@ -46,10 +46,10 @@ Present: Ida, Samuel, Filip och Abbe
 • Monday 21/12 13:00
 • Tuesday 22/12 09:00
 
-# Meeting today 21/12
+# Meeting today 21/12, Scrum Master (Filip)
 Present: Ida, Lea, Samuel, Filip och Abbe 
 • Talked through for how it went for everyone writing their cards
-• Each and every person is finished with their cards but gotta review it one more time for each one before Filip (Scrum Master) starts the sprint. So we added 1h extra for that.
+• Each and every person is finished with their cards but gotta review it one more time for each one before Scrum Master starts the sprint. So we added 1h extra on that.
 • We also planned up for upcoming check-ins for this week cause 4 of 5 persons from the team
 strives for VG which are Filip, Samuel, Lea and Ida. 
 • The scrum master started the sprint the 21/12-2026 at 14.30.
@@ -73,6 +73,7 @@ Närvarande : Abbe, Filip, Lea och Samuel
 Flera har börjat koda, andra har avslutat förberedelserna och drar igång idag. Parallellt kompletteras designen utan att blockera arbetet, och målet är minst 50 % på första kortet den här veckan (förmodligen blir majoriteten färdiga med sitt första kort). Alla har inte fått upp en branch som är länkad till Jira än, så scrum master stämmer av i slutet av dagen så att ingen har problem med det. Vi håller ett rimligt tempo med hänsyn till julveckan och att hälsan kan påverka någon, så ingen känner sig stressad.
 
 # Scrum daily Master 23/12, Kl: 09:00:
+# Scrum daily Master 22/12, Kl: 09:00:
 
 Scrum Master: Lea
 Närvarande: Ida, Samuel, Abbe, Filip
@@ -134,3 +135,14 @@ Abbe: First card problem
 
 # Upcoming scrum master check-ins
 Tuesday, 29 december, 17:00
+# Daily Scurm 29/12
+
+Scrum Master: Ida. Närvarande: Abbe, Lea, Samuel. Sen ankomst: Filip.
+
+- Status: Flera är klara eller nästan klara med sitt andra kort. Det fanns en del hinder.
+- PR & konflikter: Scrum 31 är avprovad men har en mergekonflikt som måste lösas innan Scrum 29 kan lägga in footern i sin PR och godkännas. 
+  Scrum 22 behöver godkännas.
+- Nästa steg: Filip ska kika på mergekonflikten. Abbe ska godkänna Scrum 22.
+- Påminnelse: Flytta era kort till Done om ni anser att ni är klara med dem.
+
+
