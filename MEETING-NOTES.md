@@ -42,10 +42,10 @@ Present: Ida, Samuel, Filip och Abbe
 • Individual split for who does what is completed
 • Each person has the task to finish off with 5 cards in Jira-scrum and therefore it should be 25 cards in total done by tomorrow 18/12
 
-# Meeting today 21/12
+# Meeting today 21/12, Scrum Master (Filip)
 Present: Ida, Lea, Samuel, Filip och Abbe 
 • Talked through for how it went for everyone writing their cards
-• Each and every person is finished with their cards but gotta review it one more time for each one before Filip (Scrum Master) starts the sprint. So we added 1h extra for that.
+• Each and every person is finished with their cards but gotta review it one more time for each one before Scrum Master starts the sprint. So we added 1h extra on that.
 • We also planned up for upcoming check-ins for this week cause 4 of 5 persons from the team
 strives for VG which are Filip, Samuel, Lea and Ida. 
 • The scrum master started the sprint the 21/12-2026 at 14.30.
@@ -56,3 +56,40 @@ strives for VG which are Filip, Samuel, Lea and Ida.
 Tuesday, 22 december, 09:00 (15min) 
 Wednesday, 23 december, 09:00 (15min) 
 Thursday, 24th december (christmas), 09:00 (15min) 
+
+# Daily Scrum 22/12
+
+Scrum Master: Ida 
+Närvarande : Abbe, Filip, Lea och Samuel 
+
+1. Vad har du gjort sedan förra mötet? Och har ni fått upp en branch på GitHub som är länkad till Jira?
+2. Vad tänker du göra inför nästa möte imorgon?
+3. Är det något som hindrar dig från att uträtta ditt planerade arbete?
+
+Flera har börjat koda, andra har avslutat förberedelserna och drar igång idag. Parallellt kompletteras designen utan att blockera arbetet, och målet är minst 50 % på första kortet den här veckan (förmodligen blir majoriteten färdiga med sitt första kort). Alla har inte fått upp en branch som är länkad till Jira än, så scrum master stämmer av i slutet av dagen så att ingen har problem med det. Vi håller ett rimligt tempo med hänsyn till julveckan och att hälsan kan påverka någon, så ingen känner sig stressad.
+# Scrum daily Master 22/12, Kl: 09:00:
+
+Scrum Master: Lea
+Närvarande: Ida, Samuel, Abbe, Filip
+
+check points questions: 
+
+1.Vad har du gjort sedan förra mötet?
+2.Vad tänker du göra inför nästa möte imorgon?
+3.Är det något som hindrar dig från att uträtta ditt planerade arbete?
+4. Hur mår gruppen?
+5. Vad tycker alla in gruppen om våra Figma design?
+
+  everyone working on their cards, and the gorup doing ok for now, no stress and we had a good meeting where everyone felt understood. We have more some thing to check and talk about for the next meeting. 
+
+# Daily Scurm 29/12
+
+Scrum Master: Ida. Närvarande: Abbe, Lea, Samuel. Sen ankomst: Filip.
+
+- Status: Flera är klara eller nästan klara med sitt andra kort. Det fanns en del hinder.
+- PR & konflikter: Scrum 31 är avprovad men har en mergekonflikt som måste lösas innan Scrum 29 kan lägga in footern i sin PR och godkännas. 
+  Scrum 22 behöver godkännas.
+- Nästa steg: Filip ska kika på mergekonflikten. Abbe ska godkänna Scrum 22.
+- Påminnelse: Flytta era kort till Done om ni anser att ni är klara med dem.
+
+
