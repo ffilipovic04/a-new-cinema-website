@@ -26,17 +26,37 @@
 
     <p class="empty-state" id="empty-state" hidden>Inga aktuella filmer</p>
 
-    <dialog id="my-dialog" popover>
+    <div class="my-dialog" id="my-dialog" popover role="dialog">
       <h2 id="my-dialog-title"></h2>
-      <p id="my-dialog-id"></p>
+
+      <section aria-label="Beskrivning">
+        <p id="my-dialog-description"></p>
+      </section>
+      <section aria-label="Genre">
+        <p id="my-dialog-genre"></p>
+      </section>
+      <section aria-label="Betyg">
+        <p id="my-dialog-rating"></p>
+      </section>
+      <section aria-label="Årtal">
+        <p id="my-dialog-year"></p>
+      </section>
+      <section aria-label="Speltid">
+        <p id="my-dialog-duration"></p>
+      </section>
+      <section aria-label="Ålder">
+        <p id="my-dialog-age-rating"></p>
+      </section>
+
       <button
         type="button"
+        class="my-dialog__close-btn"
         popovertarget="my-dialog"
         popovertargetaction="hide"
       >
-        Close
+        Stäng
       </button>
-    </dialog>
+    </div>
 
     <footer class="site-footer">
       <h6 class="site-footer-links">Kontakt|Öppetider|Adress</h6>
