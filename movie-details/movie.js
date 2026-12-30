@@ -6,10 +6,7 @@ const mockMovies = [
     year: 2024,
     rating: 8.5,
     featured: true,
-    genre: "Action, Sci-Fi, Adventure",
-    durationMinutes: 128,
-    ageRating: "11",
-    status: "current",
+    trailerUrl: "https://www.youtube.com/watch?v=dQw4w9WgXcQ&list=RDdQw4w9WgXcQ&start_radio=1",
     poster: "./star-cars.png",
     trailerUrl: "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
     description:
@@ -21,10 +18,7 @@ const mockMovies = [
     year: 2016,
     rating: 7.9,
     featured: false,
-    genre: "Sci-Fi, Thriller",
-    durationMinutes: 114,
-    ageRating: "15",
-    status: "current",
+    trailerUrl: "https://www.youtube.com/watch?v=dQw4w9WgXcQ&list=RDdQw4w9WgXcQ&start_radio=1",
     poster: "./star-cars.png",
     trailerUrl: "https://vimeo.com/76979871",
     description:
@@ -36,10 +30,7 @@ const mockMovies = [
     year: 2017,
     rating: 8.0,
     featured: false,
-    genre: "Action, Adventure",
-    durationMinutes: 109,
-    ageRating: "7",
-    status: "archive",
+    trailerUrl: "https://www.youtube.com/watch?v=dQw4w9WgXcQ&list=RDdQw4w9WgXcQ&start_radio=1",
     poster: "./star-cars.png",
     trailerUrl: null, // Testar saknad trailer (ingen knapp ska visas)
     description:
@@ -51,10 +42,7 @@ const mockMovies = [
     year: 2017,
     rating: 8.0,
     featured: false,
-    genre: "Sci-Fi, Sport",
-    durationMinutes: 121,
-    ageRating: "11",
-    status: "upcoming",
+    trailerUrl: "https://www.youtube.com/watch?v=dQw4w9WgXcQ&list=RDdQw4w9WgXcQ&start_radio=1",
     poster: "./star-cars.png",
     trailerUrl: "not-a-valid-url", // Testar ogiltig URL (ska inte krascha sidan)
     description:
