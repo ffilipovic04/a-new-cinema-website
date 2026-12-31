@@ -42,6 +42,10 @@ Present: Ida, Samuel, Filip och Abbe
 • Individual split for who does what is completed
 • Each person has the task to finish off with 5 cards in Jira-scrum and therefore it should be 25 cards in total done by tomorrow 18/12
 
+# Upcoming meetings 
+• Monday 21/12 13:00
+• Tuesday 22/12 09:00
+
 # Meeting today 21/12, Scrum Master (Filip)
 Present: Ida, Lea, Samuel, Filip och Abbe 
 • Talked through for how it went for everyone writing their cards
@@ -67,6 +71,8 @@ Närvarande : Abbe, Filip, Lea och Samuel
 3. Är det något som hindrar dig från att uträtta ditt planerade arbete?
 
 Flera har börjat koda, andra har avslutat förberedelserna och drar igång idag. Parallellt kompletteras designen utan att blockera arbetet, och målet är minst 50 % på första kortet den här veckan (förmodligen blir majoriteten färdiga med sitt första kort). Alla har inte fått upp en branch som är länkad till Jira än, så scrum master stämmer av i slutet av dagen så att ingen har problem med det. Vi håller ett rimligt tempo med hänsyn till julveckan och att hälsan kan påverka någon, så ingen känner sig stressad.
+
+# Scrum daily Master 23/12, Kl: 09:00:
 # Scrum daily Master 22/12, Kl: 09:00:
 
 Scrum Master: Lea
@@ -82,6 +88,53 @@ check points questions:
 
   everyone working on their cards, and the gorup doing ok for now, no stress and we had a good meeting where everyone felt understood. We have more some thing to check and talk about for the next meeting. 
 
+# Samuel (Scrum Master) – 2026-12-24
+Lea: Done! Pull request submitted (header/footer task). Currently working on a card; planning to continue with Figma and pick up another card. No blockers. Lea’s pull request is awaiting review by Filip, who is unavailable during the Christmas holiday (except for Sunday).
+
+
+Ida: Finished her card and submitted a pull request. Starting on the next card; no current blockers. Her card is awaiting review. She has limited availability during Christmas, though she would prefer not to work then.
+
+
+Abbe: Finished the "About Us" page and submitted a pull request. Next card: SCRUM 25. No blockers. The pull request has been assigned to Filip for review; he is busy during the Christmas holiday.
+
+
+Filip: Completed his first card and submitted a pull request, which has been reviewed by Samuel. Moving on to the next card (already in progress); no pull request yet. Taking time off during Christmas.
+
+
+Samuel: Completed his first card, submitted a pull request, and reviewed Filip’s card. Moving on to the next card; no blockers. Has submitted a pull request. Taking time off during the Christmas holiday.
+
+# Scrum master check in 28/12, Scrum Master (Filip)
+Present: Filip, Ida, Samuel, Lea, Abbe
+Scrum master question & answers:
+
+1. What have you done since the last meeting?
+Ida: Nothing special because of Christmas, looked through pull requests
+Samuel: Nothing special because of Christmas
+Lea: Nothing special because of Christmas
+Abbe: Nothing special because of Christmas
+
+2. What do you plan to do next?
+Ida: Begin on the next card
+Samuel: Begin on next card
+Lea: Work on Figma design, probably continue on the next card after resolving comments on her Scrum-31
+Abbe: Begin on the next card even if the first is still unresolved, waiting for Andreas to answer so that he gets help for that
+
+3. Is anything hindering you in your work?
+Ida: Nothing
+Samuel:Nothing special or problem about the code, will bring it up if so
+Lea: Nothing more than resolving the problems in first card, Scrum-31
+Abbe: Nothing more than resolving the first card
+
+4. Do you have any pull requests that need to be reviewed/approved?
+Ida: No
+Samuel: No
+Lea: Gotta resolve the problems before approve it
+Abbe: First card problem
+
+5. Any other questions or comments?
+
+# Upcoming scrum master check-ins
+Tuesday, 29 december, 17:00
 # Daily Scurm 29/12
 
 Scrum Master: Ida. Närvarande: Abbe, Lea, Samuel. Sen ankomst: Filip.
