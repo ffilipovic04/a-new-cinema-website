@@ -1,0 +1,32 @@
+[
+    {
+        "id": 1,
+        "title": "Vinterns filmfestival",
+        "category": "Festival",
+        "date": "2027-01-17",
+        "time": "18:00",
+        "auditorium": "Auditorium 1",
+        "image": "./assets/events/vinterns-filmfestival.png",
+        "description": "En helg med utvalda filmer från hela världen."
+    },
+    {
+        "id": 2,
+        "title": "Skräcknatt",
+        "category": "Live at the cinema",
+        "date": "2027-02-12",
+        "time": "22:00",
+        "auditorium": "Auditorium 1",
+        "image": "./assets/events/skracknatt.png",
+        "description": "Tre rysare i rad för dig som vågar sitta kvar."
+    },
+    {
+        "id": 3,
+        "title": "Klassikerkväll",
+        "category": "Kids' Cinema",
+        "date": "2027-03-05",
+        "time": "19:00",
+        "auditorium": "Auditorium 2",
+        "image": "./assets/events/klassikerkvall.png",
+        "description": "Vi visar älskade klassiker på stora duken igen."
+    }
+]
